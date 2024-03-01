@@ -6,12 +6,16 @@ dotnet add package OpenTelemetry.Instrumentation.AspNetCore
 dotnet add package OpenTelemetry.Exporter.OpenTelemetryProtocol
 
 dotnet add package Microsoft.EntityFrameworkCore
+dotnet add package Microsoft.EntityFrameworkCore.Design
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL.Design
 ```
 
-## Database migration
+## Database migration with EFCore
 ```
+dotnet tool install -g dotnet-ef
+dotnet tool update -g dotnet-ef
+
 dotnet ef migrations add InitialCreate
 dotnet ef database update
 ```
