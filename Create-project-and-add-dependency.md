@@ -26,3 +26,8 @@ dotnet ef database update
 dotnet restore
 dotnet run
 ```
+
+## Access to postgres
+```
+$psql -h localhost -U user -d demo
+```
