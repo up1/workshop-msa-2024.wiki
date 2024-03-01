@@ -9,3 +9,9 @@ dotnet add package Microsoft.EntityFrameworkCore
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL.Design
 ```
+
+## Run
+```
+dotnet restore
+dotnet run
+```
