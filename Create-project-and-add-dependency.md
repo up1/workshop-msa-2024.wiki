@@ -9,6 +9,11 @@ dotnet add package Microsoft.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.Design
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL.Design
+
+dotnet add package prometheus-net
+dotnet add package prometheus-net.AspNetCore
+dotnet add package prometheus-net.NetFramework.AspNet
+dotnet add package prometheus-net.AspNetCore.Grpc
 ```
 
 ## Database migration with EFCore
